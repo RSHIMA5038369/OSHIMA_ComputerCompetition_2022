@@ -46,65 +46,6 @@ mix_voice_dir='.\mix_voice\\'
 
     
 
-#合成音声のやつ
-    
-#3～20の間でランダムに抽出した音声
-#voice_name=[]
-#tmp=[]
-
-#for i in range(100):
-#    mix_voice_dir='.\mix_voice\\'
-
-#    for j in range(random.randint(3,20)):
-
-#        if random.randint(0,1)==0:
-#            E=E_label[random.randint(0,43)]
-#            if set(tmp)==set(E):
-#                j=j-1
-#                break
-
-#            voice=AudioSegment.from_file('.\JKspeech\\'+E+'.wav', format='wav')
-
-#            if j==0:
-#                r=random.randint(0,10)
-#                mix_voice=voice.overlay(voice,position=0.00002083*r)
-
-#            else:
-#                r=random.randint(0,10)
-#                mix_voice=mix_voice.overlay(voice,position=0.00002083*r)
-                
-#            tmp.append(E)
-#            mix_voice_dir=mix_voice_dir+E
-
-#        else:
-#            J=J_label[random.randint(0,43)]
-#            if set(tmp)==set(J):
-#                j=j-1
-#                break
-
-#            voice=AudioSegment.from_file('.\JKspeech\\'+J+'.wav', format='wav')
-
-#            if j==0:
-#                r=random.randint(0,10)
-#                mix_voice=voice.overlay(voice,position=0.00002083*r)
-
-#            else:
-#                r=random.randint(0,10)
-#                mix_voice=mix_voice.overlay(voice,position=0.00002083*r)
-            
-#            tmp.append(J)
-#            mix_voice_dir=mix_voice_dir+J
-            
-
-#    for k in range(i):
-#        if set(voice_name[k])==set(tmp):
-#            i=i-1
-#            break
-
-#    voice_name.append(tmp)
-    
-#    mix_voice.export(mix_voice_dir+'.wav', format = "wav")
-
 #ここからは2つの音声の組み合わせを全てやってみる
 
 
@@ -137,38 +78,6 @@ mix_voice_dir='.\mix_voice\\'
 
 
 
-##音声読み込み、分割(英語)
-#for i in range(len(E_label)):
-#    time1=0    #分割開始地点
-#    time2=500  #分割終了地点
-
-#    #データ読み込み、音声再生時間の取得
-#    audio_data = AudioSegment.from_file(path_E_wav+E_label[i]+'.wav', format='wav')
-#    time = audio_data.duration_seconds
-
-#    #0.5秒ごとに分割
-#    for j in range(int(time/0.5)+1):
-#        audio_cut=audio_data[time1:time2]
-#        time1=time1+500
-#        time2=time2+500
-
-#        #分割したwavファイルを任意の場所に保存
-#        audio_cut.export('.\cut_voice\\'+E_label[i]+"_"+str(j+1).zfill(2)+"_cut.wav", format = "wav")
-
-##音声読み込み、分割(日本語)
-#for i in range(len(J_label)):
-#    time1=0
-#    time2=500
-
-#    audio_data = AudioSegment.from_file(path_J_wav+J_label[i]+'.wav', format='wav')
-#    time = audio_data.duration_seconds
-
-#    for j in range(int(time/0.5)+1):
-#        audio_cut=audio_data[time1:time2]
-#        time1=time1+500
-#        time2=time2+500
-
-#        audio_cut.export('.\cut_voice\\'+J_label[i]+"_"+str(j+1).zfill(2)+"_cut.wav", format = "wav")
 
 ##音声読み込み、分割(合成音声) 
 ##dir=glob.glob(".\2voice\\problem.wav")
@@ -211,42 +120,6 @@ def mel(filename,x,fs):
 
 
 
-
-##音声にホワイトノイズを付与→画像変換
-#def white_noise(cut_sound,filename):
-#    x,fs=librosa.load(cut_sound,sr=48000)
-#    wn_sound=np.random.randn(len(x))*0.005+x
-  
-#    mel(os.path.splitext(filename),wn_sound,fs)
-
-#sound=glob.glob(".\2voice\cut\*.wav")
-#x,fs=librosa.load(sound,sr=48000)
-#file_name=os.path.basename(sound)
-#mel(file_name,x,fs)
-
-
-
-
-
-
-##ファイル分類用
-
-#cut_sound=glob.glob(".\mix_voice_mel\*.png")
-#i=0
-#for i in range(48,len(voice_label)):
-#    cut_sound=glob.glob(".\mix_voice_mel\\"+voice_label[i]+"\*.png")
-
-#    #for j in range(len(cut_sound)):
-#        #if voice_label[i] in cut_sound[j]:
-#        #    file_name=os.path.basename(cut_sound[j])
-#        #    os.rename(".\mix_voice_mel\\"+file_name, '.\mix_voice_mel\\'+voice_label[i]+'\\'+file_name)
-
-#    for j in range(i+1,len(voice_label)):
-#        for k in range(len(cut_sound)):
-#            if voice_label[j] in cut_sound[k]:
-#                file_name=os.path.basename(cut_sound[k])
-#                shutil.copyfile('.\mix_voice_mel\\'+voice_label[i]+'\\'+file_name, '.\mix_voice_mel\\'+voice_label[j]+'\\'+file_name)
-#                #break
 
 
 ##画像サイズ縮小(学習データ)
@@ -313,7 +186,7 @@ def main():
 
     #音声を画像に変換するための準備用
 
-    cut_sound=glob.glob(".\\JKspeech\*.wav")
+    cut_sound=glob.glob(".\\2taikai_mel\*.wav")
     i=0
     for i in range(len(cut_sound)):
         x,fs=librosa.load(cut_sound[i],sr=48000)
