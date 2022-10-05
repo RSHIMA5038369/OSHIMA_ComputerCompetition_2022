@@ -1,0 +1,14 @@
+﻿C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(513,5): warning MSB8028: 中間ディレクトリ (Debug\) に別のプロジェクト (C++Astar-DELL10-KITAKAZE.vcxproj) と共有されているファイルが含まれています。これにより、クリーンしてリビルド動作が適切に行われない可能性があります。
+  ソース.cpp
+C:\Users\SHIMA\OneDrive - 独立行政法人 国立高等専門学校機構\ドキュメント\C++Astar\ソース.cpp(79,26): warning C4018: '<': signed と unsigned の数値を比較しようとしました。
+C:\Users\SHIMA\OneDrive - 独立行政法人 国立高等専門学校機構\ドキュメント\C++Astar\ソース.cpp(101,34): warning C4018: '<': signed と unsigned の数値を比較しようとしました。
+C:\Users\SHIMA\OneDrive - 独立行政法人 国立高等専門学校機構\ドキュメント\C++Astar\ソース.cpp(108,48): warning C4018: '<=': signed と unsigned の数値を比較しようとしました。
+C:\Users\SHIMA\OneDrive - 独立行政法人 国立高等専門学校機構\ドキュメント\C++Astar\ソース.cpp(108,84): warning C4018: '<=': signed と unsigned の数値を比較しようとしました。
+C:\Users\SHIMA\OneDrive - 独立行政法人 国立高等専門学校機構\ドキュメント\C++Astar\ソース.cpp(115,34): warning C4018: '<': signed と unsigned の数値を比較しようとしました。
+C:\Users\SHIMA\OneDrive - 独立行政法人 国立高等専門学校機構\ドキュメント\C++Astar\ソース.cpp(182,30): warning C4018: '<': signed と unsigned の数値を比較しようとしました。
+C:\Users\SHIMA\OneDrive - 独立行政法人 国立高等専門学校機構\ドキュメント\C++Astar\ソース.cpp(186,37): warning C4018: '>=': signed と unsigned の数値を比較しようとしました。
+C:\Users\SHIMA\OneDrive - 独立行政法人 国立高等専門学校機構\ドキュメント\C++Astar\ソース.cpp(190,30): warning C4018: '<': signed と unsigned の数値を比較しようとしました。
+C:\Users\SHIMA\OneDrive - 独立行政法人 国立高等専門学校機構\ドキュメント\C++Astar\ソース.cpp(192,23): warning C4018: '>=': signed と unsigned の数値を比較しようとしました。
+C:\Users\SHIMA\OneDrive - 独立行政法人 国立高等専門学校機構\ドキュメント\C++Astar\ソース.cpp(204,31): warning C4018: '<': signed と unsigned の数値を比較しようとしました。
+C:\Users\SHIMA\OneDrive - 独立行政法人 国立高等専門学校機構\ドキュメント\C++Astar\ソース.cpp(206,30): warning C4018: '<': signed と unsigned の数値を比較しようとしました。
+  C++Astar.vcxproj -> C:\Users\SHIMA\OneDrive - 独立行政法人 国立高等専門学校機構\ドキュメント\C++Astar\Debug\C++Astar.exe
