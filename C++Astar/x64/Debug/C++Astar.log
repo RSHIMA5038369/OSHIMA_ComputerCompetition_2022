@@ -1,1 +1,10 @@
-﻿  C++Astar.vcxproj -> C:\Users\konns\独立行政法人 国立高等専門学校機構\competition club_2022 - ドキュメント\C++Astar\x64\Debug\C++Astar.exe
+﻿  ソース.cpp
+C:\Users\konns\独立行政法人 国立高等専門学校機構\competition club_2022 - ドキュメント\C++Astar\ソース.cpp(103,1): warning C4267: '初期化中': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\konns\独立行政法人 国立高等専門学校機構\competition club_2022 - ドキュメント\C++Astar\ソース.cpp(153,124): warning C4244: '引数': 'double' から 'float' への変換です。データが失われる可能性があります。
+C:\Users\konns\独立行政法人 国立高等専門学校機構\competition club_2022 - ドキュメント\C++Astar\ソース.cpp(356,34): warning C4267: '=': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\konns\独立行政法人 国立高等専門学校機構\competition club_2022 - ドキュメント\C++Astar\ソース.cpp(413,47): warning C4267: '初期化中': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\konns\独立行政法人 国立高等専門学校機構\competition club_2022 - ドキュメント\C++Astar\ソース.cpp(676,42): warning C4267: '初期化中': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\konns\独立行政法人 国立高等専門学校機構\competition club_2022 - ドキュメント\C++Astar\ソース.cpp(690,38): warning C4267: '=': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\konns\独立行政法人 国立高等専門学校機構\competition club_2022 - ドキュメント\C++Astar\ソース.cpp(693,53): warning C4267: '初期化中': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\konns\独立行政法人 国立高等専門学校機構\competition club_2022 - ドキュメント\C++Astar\ソース.cpp(695,49): warning C4267: '=': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+  C++Astar.vcxproj -> C:\Users\konns\独立行政法人 国立高等専門学校機構\competition club_2022 - ドキュメント\C++Astar\x64\Debug\C++Astar.exe

@@ -1,0 +1,28 @@
+﻿  c++Astar.cpp
+C:\Users\SHIMA\Procon_Honbann\C++Astar\c++Astar.cpp(76,1): warning C4267: '初期化中': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\SHIMA\Procon_Honbann\C++Astar\c++Astar.cpp(77,1): warning C4267: '初期化中': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\SHIMA\Procon_Honbann\C++Astar\c++Astar.cpp(78,1): warning C4267: '初期化中': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\SHIMA\Procon_Honbann\C++Astar\c++Astar.cpp(114,1): warning C4267: '初期化中': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\SHIMA\Procon_Honbann\C++Astar\c++Astar.cpp(179,1): warning C4267: '初期化中': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\SHIMA\Procon_Honbann\C++Astar\c++Astar.cpp(180,1): warning C4267: '初期化中': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\SHIMA\Procon_Honbann\C++Astar\c++Astar.cpp(204,1): warning C4267: '初期化中': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\SHIMA\Procon_Honbann\C++Astar\c++Astar.cpp(329,24): warning C4244: '初期化中': '_Rep' から 'double' への変換です。データが失われる可能性があります。
+          with
+          [
+              _Rep=__int64
+          ]
+C:\Users\SHIMA\Procon_Honbann\C++Astar\c++Astar.cpp(463,34): warning C4267: '=': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\SHIMA\Procon_Honbann\C++Astar\c++Astar.cpp(520,47): warning C4267: '初期化中': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\SHIMA\Procon_Honbann\C++Astar\c++Astar.cpp(787,42): warning C4267: '初期化中': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\SHIMA\Procon_Honbann\C++Astar\c++Astar.cpp(795,43): warning C4267: '=': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\SHIMA\Procon_Honbann\C++Astar\c++Astar.cpp(799,58): warning C4267: '初期化中': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\SHIMA\Procon_Honbann\C++Astar\c++Astar.cpp(805,54): warning C4267: '=': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\SHIMA\Procon_Honbann\C++Astar\c++Astar.cpp(816,38): warning C4267: '=': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\SHIMA\Procon_Honbann\C++Astar\c++Astar.cpp(819,53): warning C4267: '初期化中': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+C:\Users\SHIMA\Procon_Honbann\C++Astar\c++Astar.cpp(821,49): warning C4267: '=': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+  コード生成しています。
+  0 of 1411 functions ( 0.0%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  コード生成が終了しました。
+  C++Astar.vcxproj -> C:\Users\SHIMA\Procon_Honbann\C++Astar\x64\Release\C++Astar.exe
